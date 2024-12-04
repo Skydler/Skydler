@@ -17,11 +17,13 @@ I hold a Bachelor's degree in Systems from the National University of La Plata. 
 
 I'm passionate about programming and constantly strive to deepen my knowledge and skills. I thrive on new challenges, learn quickly, and enjoy working collaboratively in team environments.
 
+
+<!--
 <h3>Some stats:</h3>
 
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=Skydler&show_icons=true)
 
-<!--
+
 
 
 **Skydler/Skydler** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
