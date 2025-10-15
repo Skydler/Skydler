@@ -10,7 +10,7 @@
 </div>
 <br>
 
-I'm a versatile developer with experience in a wide range of technologies, including Python, JavaScript, PHP, Terraform, Docker, HTML, and CSS. My toolkit also includes frameworks like Django, Flask, React, Vue, and CakePHP. 
+I'm a versatile developer with experience in a wide range of technologies, including Python, JavaScript, Terraform, Docker, AWS. My toolkit also includes frameworks like Django, Flask, FastAPI, React and Vue. 
 <br>
 
 I hold a Bachelor's degree in Systems from the National University of La Plata. During my time there, I worked as a teaching assistant and researcher for two years. My thesis, which won multiple awards, was published as a paper in Springer.
