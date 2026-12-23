@@ -8,7 +8,7 @@
 
 <div align="center">
 
-### I like fixing problems and making slow things fast.
+### I fix problems and make slow things fast.
 
 Full-Stack Engineer at [@caylent](https://github.com/caylent) &#183; Buenos Aires, Argentina
 
