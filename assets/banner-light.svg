@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 300" width="1280" height="300" role="img" aria-labelledby="title desc">
+  <title id="title">Leonel Mandarino - Full-Stack Engineer</title>
+  <desc id="desc">Banner with the name Leonel Mandarino, Full-Stack Engineer in Buenos Aires, Argentina, @Skydler, skydler.me</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8fafc"/>
+      <stop offset="1" stop-color="#eef2f7"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.79" cy="0.5" r="0.55">
+      <stop offset="0" stop-color="#e63946" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#e63946" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.6" stop-color="#ffffff" stop-opacity="1"/>
+    </linearGradient>
+    <mask id="keys-fade">
+      <rect x="770" y="0" width="510" height="300" fill="url(#fade)"/>
+    </mask>
+  </defs>
+
+  <rect width="1280" height="300" rx="24" fill="url(#bg)"/>
+  <rect width="1280" height="300" rx="24" fill="url(#glow)"/>
+
+  <g mask="url(#keys-fade)">
+    <rect x="838" y="32" width="50" height="50" rx="11" fill="#ffffff" stroke="#d5deea" stroke-width="1.5"/>
+    <rect x="848" y="41" width="30" height="6" rx="3" fill="#f1f5f9"/>
+    <rect x="900" y="32" width="50" height="50" rx="11" fill="#ffffff" stroke="#d5deea" stroke-width="1.5"/>
+    <rect x="910" y="41" width="30" height="6" rx="3" fill="#f1f5f9"/>
+    <rect x="962" y="32" width="50" height="50" rx="11" fill="#e63946" stroke="#e63946" stroke-width="1.5" fill-opacity="0.9"/>
+    <rect x="1024" y="32" width="50" height="50" rx="11" fill="#e63946" stroke="#e63946" stroke-width="1.5" fill-opacity="0.9"/>
+    <rect x="1086" y="32" width="50" height="50" rx="11" fill="#e63946" stroke="#e63946" stroke-width="1.5" fill-opacity="0.9"/>
+    <rect x="1148" y="32" width="50" height="50" rx="11" fill="#ffffff" stroke="#d5deea" stroke-width="1.5"/>
+    <rect x="1158" y="41" width="30" height="6" rx="3" fill="#f1f5f9"/>
+    <rect x="1210" y="32" width="50" height="50" rx="11" fill="#457b9d" stroke="#457b9d" stroke-width="1.5" fill-opacity="0.9"/>
+    <rect x="838" y="94" width="50" height="50" rx="11" fill="#f0af2e" stroke="#f0af2e" stroke-width="1.5" fill-opacity="0.9"/>
+    <rect x="900" y="94" width="50" height="50" rx="11" fill="#ffffff" stroke="#d5deea" stroke-width="1.5"/>
+    <rect x="910" y="103" width="30" height="6" rx="3" fill="#f1f5f9"/>
+    <rect x="962" y="94" width="50" height="50" rx="11" fill="#ffffff" stroke="#d5deea" stroke-width="1.5"/>
+    <rect x="972" y="103" width="30" height="6" rx="3" fill="#f1f5f9"/>
+    <rect x="1024" y="94" width="50" height="50" rx="11" fill="#ffffff" stroke="#d5deea" stroke-width="1.5"/>
+    <rect x="1034" y="103" width="30" height="6" rx="3" fill="#f1f5f9"/>
+    <rect x="1086" y="94" width="50" height="50" rx="11" fill="#ffffff" stroke="#d5deea" stroke-width="1.5"/>
+    <rect x="1096" y="103" width="30" height="6" rx="3" fill="#f1f5f9"/>
+    <rect x="1148" y="94" width="50" height="50" rx="11" fill="#ffffff" stroke="#d5deea" stroke-width="1.5"/>
+    <rect x="1158" y="103" width="30" height="6" rx="3" fill="#f1f5f9"/>
+    <rect x="1210" y="94" width="50" height="50" rx="11" fill="#ffffff" stroke="#d5deea" stroke-width="1.5"/>
+    <rect x="1220" y="103" width="30" height="6" rx="3" fill="#f1f5f9"/>
+    <rect x="838" y="156" width="50" height="50" rx="11" fill="#f0af2e" stroke="#f0af2e" stroke-width="1.5" fill-opacity="0.9"/>
+    <rect x="900" y="156" width="50" height="50" rx="11" fill="#ffffff" stroke="#d5deea" stroke-width="1.5"/>
+    <rect x="910" y="165" width="30" height="6" rx="3" fill="#f1f5f9"/>
+    <rect x="962" y="156" width="50" height="50" rx="11" fill="#ffffff" stroke="#d5deea" stroke-width="1.5"/>
+    <rect x="972" y="165" width="30" height="6" rx="3" fill="#f1f5f9"/>
+    <rect x="1024" y="156" width="50" height="50" rx="11" fill="#2a9d8f" stroke="#2a9d8f" stroke-width="1.5" fill-opacity="0.9"/>
+    <rect x="1086" y="156" width="50" height="50" rx="11" fill="#ffffff" stroke="#d5deea" stroke-width="1.5"/>
+    <rect x="1096" y="165" width="30" height="6" rx="3" fill="#f1f5f9"/>
+    <rect x="1148" y="156" width="50" height="50" rx="11" fill="#ffffff" stroke="#d5deea" stroke-width="1.5"/>
+    <rect x="1158" y="165" width="30" height="6" rx="3" fill="#f1f5f9"/>
+    <rect x="1210" y="156" width="50" height="50" rx="11" fill="#f0af2e" stroke="#f0af2e" stroke-width="1.5" fill-opacity="0.9"/>
+    <rect x="838" y="218" width="50" height="50" rx="11" fill="#ffffff" stroke="#d5deea" stroke-width="1.5"/>
+    <rect x="848" y="227" width="30" height="6" rx="3" fill="#f1f5f9"/>
+    <rect x="900" y="218" width="50" height="50" rx="11" fill="#ffffff" stroke="#d5deea" stroke-width="1.5"/>
+    <rect x="910" y="227" width="30" height="6" rx="3" fill="#f1f5f9"/>
+    <rect x="962" y="218" width="50" height="50" rx="11" fill="#e63946" stroke="#e63946" stroke-width="1.5" fill-opacity="0.9"/>
+    <rect x="1024" y="218" width="50" height="50" rx="11" fill="#ffffff" stroke="#d5deea" stroke-width="1.5"/>
+    <rect x="1034" y="227" width="30" height="6" rx="3" fill="#f1f5f9"/>
+    <rect x="1086" y="218" width="50" height="50" rx="11" fill="#ffffff" stroke="#d5deea" stroke-width="1.5"/>
+    <rect x="1096" y="227" width="30" height="6" rx="3" fill="#f1f5f9"/>
+    <rect x="1148" y="218" width="50" height="50" rx="11" fill="#f0af2e" stroke="#f0af2e" stroke-width="1.5" fill-opacity="0.9"/>
+    <rect x="1210" y="218" width="50" height="50" rx="11" fill="#ffffff" stroke="#d5deea" stroke-width="1.5"/>
+    <rect x="1220" y="227" width="30" height="6" rx="3" fill="#f1f5f9"/>
+  </g>
+
+  <rect x="0.5" y="0.5" width="1279" height="299" rx="23.5" fill="none" stroke="#d9e1ec"/>
+
+  <rect x="72" y="73" width="22" height="4" rx="2" fill="#e63946"/>
+  <text x="106" y="82" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="17" letter-spacing="1.5" fill="#d62839">$ whoami</text>
+
+  <text x="70" y="160" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="66" font-weight="800" letter-spacing="-1.8" fill="#0f172a">Leonel Mandarino</text>
+
+  <text x="72" y="210" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="#334155">Full-Stack Engineer <tspan fill="#64748b" font-weight="400">&#183;  Buenos Aires, Argentina</tspan></text>
+
+  <text x="72" y="252" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" fill="#64748b"><tspan fill="#e63946">@</tspan>Skydler  <tspan fill="#d9e1ec">/</tspan>  skydler.me</text>
+</svg>
